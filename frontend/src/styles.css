@@ -11934,6 +11934,17 @@ a.ledger-chip:focus-visible {
   }
 }
 
+@media (max-width: 359px) {
+  .invoice-row--dues .invoice-row__action-pair {
+    flex-wrap: wrap;
+  }
+
+  .invoice-row--dues .invoice-row__action-pair .button,
+  .invoice-row--dues .invoice-row__action-pair .button:first-child:not(:last-child) {
+    flex: 1 1 100%;
+  }
+}
+
 /* ── Reports › Sales by person (#1484) ──────────────────────────────── */
 .sales-person-table {
   min-width: 0;
